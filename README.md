@@ -1,23 +1,27 @@
-# Shehar Driver 3D
+# City Driver 3D
 
-Browser mein khelne wala 3D open-world driving game.
+A 3D open-world driving game that runs in your browser.
 
-Khelo: https://rajeshprajapat-nitro.github.io/3D-City/
+Play here: https://rajeshprajapat-nitro.github.io/3D-City/
 
-## Kaise khelein
-- Peele nishaan par sawari uthao, hare nishaan par chhodo.
-- Jaldi pahunchoge to zyada paise milenge.
-- Paison se Garage mein nayi cars kharido.
-- Takkar maarne par paise katte hain, aur zyada takkar par police peeche padti hai.
+## How to play
+- Pick up a passenger at the yellow marker and drop them at the green one.
+- The faster you arrive, the more money you earn.
+- Spend your earnings in the Garage to buy faster cars.
+- Crashing costs you money, and too many crashes bring the police after you.
 
 ## Controls
-- Computer: WASD ya arrow keys, Space se handbrake
-- Phone: screen ke neeche ke buttons
+- Computer: WASD or arrow keys, Space for the handbrake
+- Phone: on-screen buttons at the bottom
 
-## Khaasiyat
-- Din, raat aur baarish
-- Traffic lights aur paidal log
-- 4 alag cars
-- Jaipur se prerit shehar: Hawa Mahal aur Johri Bazaar
+## Features
+- Day, night and rain
+- Traffic lights and pedestrians
+- 4 different cars to unlock
+- A Jaipur-inspired city with Hawa Mahal and Johri Bazaar landmarks
+- Minimap, speedometer and timed passenger jobs
 
-Claude ki madad se banaya gaya.
+## Built with
+- HTML, JavaScript and Three.js
+
+Built with the help of Claude.
